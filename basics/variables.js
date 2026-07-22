@@ -66,3 +66,19 @@ console.log(baseUrl,validUsername,loginAttempts);
 
 
 //const timeout;
+
+//Fix Q7
+const user = {name:'Surendran'};
+user.name = 'Admin';
+console.log(user.name);
+
+//Fix Q14
+let x = 10;
+x = 20;
+console.log(x);
+
+//Fix Q15
+let errrorMessage;
+console.log(errorMessage);
+errorMessage = 'Login failed';
+console.log(errorMessage);
